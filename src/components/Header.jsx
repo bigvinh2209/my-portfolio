@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom'
+
 function Header() {
   return (
-    <header className="bg-slate-500 text-white p-5">
-      <nav className="flex gap-6">
+    <header className="bg-blue-950 p-3 text-center">
+      <p className="font-bold">Vinh Khang Diep</p>
+      <nav className="mt-2 flex justify-center gap-3 text-blue-200">
         <Link to="/">Home</Link>
         <Link to="/about">About</Link>
         <Link to="/work">Work</Link>
